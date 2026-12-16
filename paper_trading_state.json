@@ -56,13 +56,13 @@
     "start_balance": 50.0
   },
   "BTCUSDT_15m_False": {
-    "balance": 70.46019920282073,
-    "position": "SHORT",
+    "balance": 69.33672627237219,
+    "position": null,
     "entry_price": 43445.97,
     "trailing_stop": 43663.19985,
     "trades": 160,
     "wins": 60,
-    "losses": 99,
+    "losses": 100,
     "max_profit_long": 2.5568904336954814,
     "max_loss_long": -1.3030097013810125,
     "max_profit_short": 8.194730100488405,
@@ -82,12 +82,12 @@
     "max_loss_short": -1.655011929243663
   },
   "ETHUSDT_1h_False": {
-    "balance": 92.51267680401178,
-    "position": "SHORT",
+    "balance": 93.74448650199696,
+    "position": null,
     "entry_price": 1370.17,
     "trailing_stop": 1345.1724,
     "trades": 103,
-    "wins": 57,
+    "wins": 58,
     "losses": 45,
     "max_profit_long": 12.09425756768595,
     "max_loss_long": -2.7171780583804024,
