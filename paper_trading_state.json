@@ -69,13 +69,13 @@
     "max_loss_short": -1.711978967920685
   },
   "BTCUSDT_1h_True": {
-    "balance": 72.41718135871125,
-    "position": "SHORT",
+    "balance": 71.46356771147204,
+    "position": null,
     "entry_price": 45246.19,
     "trailing_stop": 44993.43794999999,
     "trades": 58,
     "wins": 24,
-    "losses": 33,
+    "losses": 34,
     "max_profit_long": 3.5408596561672105,
     "max_loss_long": -0.8667156842374452,
     "max_profit_short": 14.543628297506517,
