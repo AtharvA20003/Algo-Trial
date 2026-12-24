@@ -82,12 +82,12 @@
     "max_loss_short": -1.655011929243663
   },
   "ETHUSDT_1h_False": {
-    "balance": 93.74448650199696,
-    "position": "LONG",
+    "balance": 95.31212825946244,
+    "position": null,
     "entry_price": 1519.19,
     "trailing_stop": 1570.39855,
     "trades": 104,
-    "wins": 58,
+    "wins": 59,
     "losses": 45,
     "max_profit_long": 12.09425756768595,
     "max_loss_long": -2.7171780583804024,
