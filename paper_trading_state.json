@@ -56,13 +56,13 @@
     "start_balance": 50.0
   },
   "BTCUSDT_15m_False": {
-    "balance": 71.44780290622332,
-    "position": "SHORT",
+    "balance": 70.8056560742595,
+    "position": null,
     "entry_price": 49204.68,
     "trailing_stop": 49450.7034,
     "trades": 163,
     "wins": 62,
-    "losses": 100,
+    "losses": 101,
     "max_profit_long": 2.5568904336954814,
     "max_loss_long": -1.3030097013810125,
     "max_profit_short": 8.194730100488405,
